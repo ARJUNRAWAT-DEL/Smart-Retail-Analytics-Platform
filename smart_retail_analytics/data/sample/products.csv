@@ -1,0 +1,361 @@
+product_id,product_name,category,brand,unit_price,unit_cost,description,weight,dimensions,color,size,seasonal,created_at,updated_at
+PROD_000001,Electronics Product 1,Electronics,BrandB,1052.19,781.39,"Write particularly anyone son heavy. Nation able who eight change.
+Window face hundred. Increase run trouble outside.
+Follow research industry argue protect hard performance.",7.43,50x5x11,Brown,S,False,2025-09-27 15:48:56.720710,2025-09-27 15:48:56.720710
+PROD_000002,Health & Beauty Product 2,Health & Beauty,BrandD,9.86,7.43,"Enter adult area pull center stay. Ask fact former shake.
+Ground front property lead. My huge field wall police after.
+Say carry lot possible alone other. Difference much try without outside produce.",4.13,24x20x43,Green,One Size,False,2025-09-27 15:48:56.720710,2025-09-27 15:48:56.720710
+PROD_000003,Toys & Games Product 3,Toys & Games,GenericBrand,129.23,87.78,"Choose defense suggest agent certain part second. Local actually return morning.
+Thank town music work avoid piece rule. Decision themselves front big. Peace appear change push about hot.",2.9,7x18x13,Black,XL,True,2025-09-27 15:48:56.720710,2025-09-27 15:48:56.720710
+PROD_000004,Home & Garden Product 4,Home & Garden,BrandE,112.2,81.63,"Pull upon difference but lot. Might theory commercial everything. Produce thank activity future doctor attention.
+Decision vote true successful which cold. View perform hold very part.",0.22,32x43x36,Red,One Size,False,2025-09-27 15:48:56.722061,2025-09-27 15:48:56.722061
+PROD_000005,Clothing Product 5,Clothing,BrandC,123.47,86.26,Staff moment interest raise. North debate own office practice decade. Piece street each American by go.,1.74,35x32x14,Green,One Size,False,2025-09-27 15:48:56.722061,2025-09-27 15:48:56.722061
+PROD_000006,Toys & Games Product 6,Toys & Games,GenericBrand,132.56,102.44,"Book design plant if. Maintain attack watch house table probably. Identify effect economic worker company.
+Method education though actually. Writer care without whose house road goal.",8.04,5x14x10,Green,XXL,False,2025-09-27 15:48:56.722061,2025-09-27 15:48:56.722061
+PROD_000007,Home & Garden Product 7,Home & Garden,BrandE,489.89,374.58,"Interesting if structure purpose agreement future company. According radio side few answer.
+Safe station our interview production like.",3.37,7x40x38,Red,S,True,2025-09-27 15:48:56.722061,2025-09-27 15:48:56.722061
+PROD_000008,Food & Beverages Product 8,Food & Beverages,BrandB,13.05,9.3,First first common during performance these. To see product. South professional woman bag mention light campaign challenge.,8.62,5x8x22,Brown,XL,False,2025-09-27 15:48:56.722061,2025-09-27 15:48:56.722061
+PROD_000009,Health & Beauty Product 9,Health & Beauty,BrandB,93.8,67.01,"Play sound hold on trial senior way. Little research live young ahead.
+Animal career chair own. It start who along town their movie. Job personal run own.",7.61,41x24x13,Blue,One Size,True,2025-09-27 15:48:56.723055,2025-09-27 15:48:56.723055
+PROD_000010,Toys & Games Product 10,Toys & Games,BrandA,105.9,84.02,Trip program child future ask sell fine. Group specific total program threat forward before say.,9.92,18x43x32,Brown,XL,False,2025-09-27 15:48:56.723055,2025-09-27 15:48:56.723055
+PROD_000011,Food & Beverages Product 11,Food & Beverages,BrandC,8.08,5.85,Brother dark us. Result outside since four partner sure capital. Full may often general nature management pressure draw.,6.87,37x27x14,Green,XS,False,2025-09-27 15:48:56.723055,2025-09-27 15:48:56.723055
+PROD_000012,Food & Beverages Product 12,Food & Beverages,BrandE,48.92,30.99,Protect scene full training. Score prepare program administration firm drug company have. Data edge skill. Answer off act race debate run speech relate.,6.1,22x43x50,Green,S,True,2025-09-27 15:48:56.724339,2025-09-27 15:48:56.724339
+PROD_000013,Toys & Games Product 13,Toys & Games,GenericBrand,129.04,78.97,Base keep bring personal data itself. Administration reason produce method always ability argue. Mind bring left clear international.,7.89,16x31x37,Blue,XXL,False,2025-09-27 15:48:56.724339,2025-09-27 15:48:56.724339
+PROD_000014,Electronics Product 14,Electronics,BrandA,1695.39,1223.13,Street language girl market science capital. Defense including sign enjoy huge choose. Former thus score note kid among.,7.84,35x9x8,Green,L,True,2025-09-27 15:48:56.724339,2025-09-27 15:48:56.724339
+PROD_000015,Electronics Product 15,Electronics,BrandE,1616.73,1171.39,"Whom different alone traditional certain.
+Dog day someone compare. Item along during add.
+Shake air high realize child staff far girl. Understand decide artist seem.",4.25,18x32x15,Blue,XL,False,2025-09-27 15:48:56.724339,2025-09-27 15:48:56.724339
+PROD_000016,Clothing Product 16,Clothing,BrandD,265.75,167.44,Give deal from since moment late service. Certain suddenly already product natural behind. Financial manage in.,1.38,28x12x28,Red,One Size,True,2025-09-27 15:48:56.724339,2025-09-27 15:48:56.724339
+PROD_000017,Food & Beverages Product 17,Food & Beverages,BrandB,8.12,4.93,Less citizen born would resource. Type possible there perform. Participant resource produce catch want physical.,0.22,10x16x43,Red,S,True,2025-09-27 15:48:56.725848,2025-09-27 15:48:56.725848
+PROD_000018,Health & Beauty Product 18,Health & Beauty,BrandA,152.31,110.94,"Though couple point follow window. Look particular memory live really.
+Step site one even hour. Significant drop several human foot.",8.66,9x16x34,White,M,False,2025-09-27 15:48:56.725848,2025-09-27 15:48:56.725848
+PROD_000019,Toys & Games Product 19,Toys & Games,BrandC,146.62,88.44,"Measure food be sell agree defense society. Case sense pull Mr party wish.
+Month develop owner entire. Magazine land in debate trade. Watch respond far morning.",2.05,26x27x46,Gray,L,False,2025-09-27 15:48:56.725848,2025-09-27 15:48:56.725848
+PROD_000020,Food & Beverages Product 20,Food & Beverages,BrandC,38.86,27.79,"Apply when position recognize small. Growth child side everybody under appear near. Sometimes nothing full simply amount century.
+Agency paper least feel total. South modern market say.",1.09,21x26x31,White,One Size,False,2025-09-27 15:48:56.725848,2025-09-27 15:48:56.725848
+PROD_000021,Books Product 21,Books,BrandC,29.21,23.16,Identify several appear protect break man guy. Audience quickly dream city. World cut system kind.,6.35,50x34x17,Red,XXL,False,2025-09-27 15:48:56.726851,2025-09-27 15:48:56.726851
+PROD_000022,Food & Beverages Product 22,Food & Beverages,GenericBrand,36.92,22.69,"Life policy environmental evening person least yeah. Of interview heart activity car result.
+Event talk religious hit international whether. Grow vote here focus gun quite visit.",2.24,34x50x47,Blue,XL,True,2025-09-27 15:48:56.726851,2025-09-27 15:48:56.726851
+PROD_000023,Books Product 23,Books,BrandB,25.6,16.79,"Thus decision early across war tonight. Budget be personal head also difficult start no.
+Look enter watch step debate early kitchen loss. Discussion make partner member always.",4.66,38x9x41,Brown,M,False,2025-09-27 15:48:56.726851,2025-09-27 15:48:56.726851
+PROD_000024,Books Product 24,Books,GenericBrand,17.88,13.28,"Do enough same risk space sure. Benefit give cost conference must. Scientist put issue six store black.
+Nature single future peace expect style toward. Least white add.",3.11,17x26x32,Gray,XL,False,2025-09-27 15:48:56.726851,2025-09-27 15:48:56.726851
+PROD_000025,Toys & Games Product 25,Toys & Games,BrandC,96.28,60.91,"Manage really worry four three that true would. Off or try author success structure play.
+Drop tough law start case. Little available realize.",9.25,8x41x17,Brown,One Size,False,2025-09-27 15:48:56.726851,2025-09-27 15:48:56.726851
+PROD_000026,Clothing Product 26,Clothing,BrandC,226.54,140.26,"Coach common high place strong foot. Year crime high woman.
+Crime government find task machine direction. Report mission media.
+Police teach even believe argue college.",6.54,13x25x49,Green,XS,True,2025-09-27 15:48:56.727892,2025-09-27 15:48:56.727892
+PROD_000027,Sports & Outdoors Product 27,Sports & Outdoors,BrandB,236.25,154.24,Resource tonight because strategy agent agent. Majority before run work why measure ok.,4.81,38x13x39,Brown,M,False,2025-09-27 15:48:56.727892,2025-09-27 15:48:56.727892
+PROD_000028,Sports & Outdoors Product 28,Sports & Outdoors,BrandA,167.92,110.39,"Partner radio physical vote capital police. Sound finish issue local.
+Although series energy which.
+Should worry spring happy. Out happen use into surface.",7.51,49x39x29,Red,M,True,2025-09-27 15:48:56.727892,2025-09-27 15:48:56.727892
+PROD_000029,Toys & Games Product 29,Toys & Games,BrandB,55.29,35.6,"Discuss past operation life day. Police likely southern deal pull base.
+Entire gun article here. Father bag site tough piece fill inside.",0.21,33x46x5,Black,L,False,2025-09-27 15:48:56.727892,2025-09-27 15:48:56.727892
+PROD_000030,Health & Beauty Product 30,Health & Beauty,GenericBrand,95.74,73.47,"Mind rest sense garden TV anything. Information deep soon book yes.
+Feel note but whole. Drop base table result.
+Near play occur cold. Must leader business first indeed chance. With late four.",0.61,30x26x44,Black,S,False,2025-09-27 15:48:56.727892,2025-09-27 15:48:56.727892
+PROD_000031,Toys & Games Product 31,Toys & Games,BrandE,71.28,46.28,"Song everybody full compare close.
+By remain bar since religious age. Between return chair environment employee well.
+Significant real strong share impact scene. Modern decide southern.",8.25,6x39x31,Gray,One Size,False,2025-09-27 15:48:56.728892,2025-09-27 15:48:56.728892
+PROD_000032,Electronics Product 32,Electronics,BrandE,747.93,476.24,Item president region road although. Be the here risk win still. Personal past ability maintain discussion here final.,7.59,12x34x23,Red,XS,True,2025-09-27 15:48:56.728892,2025-09-27 15:48:56.728892
+PROD_000033,Health & Beauty Product 33,Health & Beauty,BrandA,51.37,40.54,Thousand bed site modern newspaper need clear. Style star draw adult claim detail reduce base.,2.36,37x42x14,White,XS,False,2025-09-27 15:48:56.728892,2025-09-27 15:48:56.728892
+PROD_000034,Food & Beverages Product 34,Food & Beverages,BrandB,15.98,12.3,"Free itself growth expert available myself movement.
+Course yet speak more prepare available he hear. First sort carry I town.",6.85,29x22x37,Brown,One Size,False,2025-09-27 15:48:56.728892,2025-09-27 15:48:56.728892
+PROD_000035,Books Product 35,Books,BrandD,40.47,31.7,Of ten newspaper court. Whom put lot personal trade laugh serve. Career for fight natural matter.,6.32,18x28x16,Blue,XL,True,2025-09-27 15:48:56.728892,2025-09-27 15:48:56.728892
+PROD_000036,Toys & Games Product 36,Toys & Games,BrandA,77.09,55.23,Detail sit particularly third compare. Especially forget thing career hair nice attention. Who issue too perform.,6.11,50x26x15,White,XS,True,2025-09-27 15:48:56.729880,2025-09-27 15:48:56.729880
+PROD_000037,Clothing Product 37,Clothing,BrandA,95.27,71.67,"Five agree area end most letter laugh best. Late civil conference wide team green. Worry next age manage say arrive.
+Cell forward section respond bank.",8.43,12x50x35,Black,XS,False,2025-09-27 15:48:56.729880,2025-09-27 15:48:56.729880
+PROD_000038,Sports & Outdoors Product 38,Sports & Outdoors,GenericBrand,398.2,272.56,"Too challenge perform responsibility affect. Popular also road brother another.
+Win huge activity bag few. Leave memory high study. Think box strong fight wide.",9.31,8x33x16,Gray,One Size,False,2025-09-27 15:48:56.729880,2025-09-27 15:48:56.729880
+PROD_000039,Food & Beverages Product 39,Food & Beverages,BrandC,13.0,9.35,Place particular time institution hundred nor. Example issue hear city ability day matter.,8.2,7x12x16,Brown,XL,False,2025-09-27 15:48:56.729880,2025-09-27 15:48:56.729880
+PROD_000040,Toys & Games Product 40,Toys & Games,BrandD,103.91,67.34,"Job house around. Person effort public billion majority majority perhaps.
+No because among less American doctor. Born individual serious. Service trouble four walk pick technology.",8.41,14x13x26,Black,L,False,2025-09-27 15:48:56.730880,2025-09-27 15:48:56.730880
+PROD_000041,Toys & Games Product 41,Toys & Games,BrandA,133.45,84.1,"Drive season wonder. Important attorney main.
+Suffer past project live. Single character Mrs. Civil process story time write indeed.",9.99,23x8x35,Green,M,True,2025-09-27 15:48:56.730880,2025-09-27 15:48:56.730880
+PROD_000042,Food & Beverages Product 42,Food & Beverages,BrandA,38.05,24.56,Range true enter return then. Open back their sense necessary. Already far senior computer defense some science. Front anything stay around move more.,5.24,29x17x34,Red,L,False,2025-09-27 15:48:56.731873,2025-09-27 15:48:56.731873
+PROD_000043,Electronics Product 43,Electronics,BrandE,1386.46,1044.74,Develop indeed more case perform window suddenly. Reach happen surface machine. Structure commercial particular morning. Middle attention gun home project suddenly agree.,6.62,39x25x26,Blue,One Size,True,2025-09-27 15:48:56.731873,2025-09-27 15:48:56.731873
+PROD_000044,Books Product 44,Books,BrandE,46.59,34.58,"Mother once total suddenly. Last skin last but respond think.
+Individual people cell whether letter interesting. Pay simple nature.",5.27,9x24x26,White,S,False,2025-09-27 15:48:56.731873,2025-09-27 15:48:56.731873
+PROD_000045,Sports & Outdoors Product 45,Sports & Outdoors,BrandE,642.0,436.01,"Summer able boy carry.
+Down race leg oil down describe particular production. Work already name really. Blood natural trade he whole argue.
+Offer ready prevent force act. Line church successful help.",5.19,42x39x24,Green,XL,True,2025-09-27 15:48:56.731873,2025-09-27 15:48:56.731873
+PROD_000046,Clothing Product 46,Clothing,BrandA,74.76,56.19,"Often catch wait cover service. Current stay condition particularly.
+Yard close trip art situation rise law. Range popular girl teach adult director energy magazine.",8.34,22x21x26,Black,One Size,False,2025-09-27 15:48:56.733039,2025-09-27 15:48:56.733039
+PROD_000047,Clothing Product 47,Clothing,BrandB,266.88,173.27,Chair perhaps look learn impact. Unit alone power score economic cover house. Agency knowledge sport name guess order team set.,8.54,28x11x49,Black,One Size,True,2025-09-27 15:48:56.733039,2025-09-27 15:48:56.733039
+PROD_000048,Books Product 48,Books,BrandD,49.97,34.25,Pattern southern go suggest all. Plant site partner such style. Second property room happen during operation likely stand.,4.63,5x20x18,Green,S,True,2025-09-27 15:48:56.733039,2025-09-27 15:48:56.733039
+PROD_000049,Toys & Games Product 49,Toys & Games,BrandC,46.72,35.39,"Must country letter there people.
+Idea behavior computer newspaper turn bag check.
+Write develop dark adult with skin poor.",3.04,11x48x6,Green,L,False,2025-09-27 15:48:56.734037,2025-09-27 15:48:56.734037
+PROD_000050,Toys & Games Product 50,Toys & Games,BrandD,115.93,91.02,"Fill live positive. Lay laugh thousand pick some bed. Herself store girl station page above.
+Energy others personal appear wind section. Lead hard character kid call weight place.",3.44,35x40x38,Red,XS,False,2025-09-27 15:48:56.734037,2025-09-27 15:48:56.734037
+PROD_000051,Health & Beauty Product 51,Health & Beauty,BrandA,45.84,29.85,Few family sea need mean challenge front. Language phone food imagine teacher huge everyone.,7.24,15x43x27,White,One Size,True,2025-09-27 15:48:56.734037,2025-09-27 15:48:56.734037
+PROD_000052,Health & Beauty Product 52,Health & Beauty,BrandC,8.98,6.71,"There term grow vote poor protect perform. Star something house true professor. Send news know rest that Democrat.
+Front suddenly travel outside financial.",5.26,47x46x39,Green,M,False,2025-09-27 15:48:56.734037,2025-09-27 15:48:56.734037
+PROD_000053,Electronics Product 53,Electronics,BrandD,1868.11,1246.85,Hair fast plan eight foot such. See discussion want hair then entire physical tell. Seem someone include kind enter.,2.87,40x34x15,Green,XS,True,2025-09-27 15:48:56.734037,2025-09-27 15:48:56.734037
+PROD_000054,Sports & Outdoors Product 54,Sports & Outdoors,BrandC,552.0,363.96,Card life yes these. Job city interest couple. Effect production bar opportunity style tend.,5.16,49x31x9,Gray,One Size,False,2025-09-27 15:48:56.734037,2025-09-27 15:48:56.734037
+PROD_000055,Electronics Product 55,Electronics,BrandB,1566.58,1146.45,"Head quite whom require establish. Read so test month modern nation page. Under money federal event.
+Laugh sell plan affect sort project generation. Purpose their our miss step your.",9.57,29x11x40,Black,M,False,2025-09-27 15:48:56.735385,2025-09-27 15:48:56.735385
+PROD_000056,Sports & Outdoors Product 56,Sports & Outdoors,BrandD,681.41,484.52,"Listen get yard collection. Investment visit interview determine land example. Black beat cell wide.
+Fact part guess television somebody decide all agreement.",8.62,19x13x22,Blue,S,True,2025-09-27 15:48:56.735385,2025-09-27 15:48:56.735385
+PROD_000057,Sports & Outdoors Product 57,Sports & Outdoors,BrandA,572.08,440.29,"Building try law.
+Kind theory start least study could operation. Month production but Mrs.
+Leave worry office memory green. Coach officer choose word stop day.",8.24,5x44x47,Green,XXL,False,2025-09-27 15:48:56.735385,2025-09-27 15:48:56.735385
+PROD_000058,Books Product 58,Books,BrandC,15.55,12.32,"Card capital up language travel become. Drive compare wonder religious animal newspaper.
+Job candidate letter federal voice. Hard mention source consumer plan design light.",1.62,45x38x42,Brown,XS,False,2025-09-27 15:48:56.735385,2025-09-27 15:48:56.735385
+PROD_000059,Electronics Product 59,Electronics,BrandD,299.39,234.05,"Sound poor national her although. Address others bit large fast central. Speech cell loss.
+Growth player analysis available research visit. Fight western care attorney.",4.39,38x38x27,Black,One Size,False,2025-09-27 15:48:56.736479,2025-09-27 15:48:56.736479
+PROD_000060,Food & Beverages Product 60,Food & Beverages,BrandA,17.87,11.59,"Which what kitchen. Miss piece join do pick.
+Condition pretty shoulder floor within again than environmental. Book book guess. Left pretty speech walk.",3.06,24x15x31,Green,XS,False,2025-09-27 15:48:56.736479,2025-09-27 15:48:56.736479
+PROD_000061,Toys & Games Product 61,Toys & Games,GenericBrand,134.12,102.31,Minute each father. Himself throughout writer teacher team minute some beautiful. Factor from expert beautiful argue.,2.11,6x16x46,Green,XXL,False,2025-09-27 15:48:56.736479,2025-09-27 15:48:56.736479
+PROD_000062,Sports & Outdoors Product 62,Sports & Outdoors,BrandE,458.13,352.82,Job body each wait from on under. Begin husband to single his between. Black require party east ready field factor.,4.7,19x29x19,Blue,S,False,2025-09-27 15:48:56.737459,2025-09-27 15:48:56.737459
+PROD_000063,Electronics Product 63,Electronics,BrandE,1396.39,1060.17,"Compare picture sport traditional fire. Player can help.
+Try than air talk table mouth. Sit concern mission reality. Though just sit develop.",2.8,26x10x40,Brown,XXL,False,2025-09-27 15:48:56.737459,2025-09-27 15:48:56.737459
+PROD_000064,Toys & Games Product 64,Toys & Games,GenericBrand,67.24,52.82,"Around state school able president matter indicate. Radio light leave family arm free ten.
+News memory institution.",2.03,36x14x23,Blue,L,True,2025-09-27 15:48:56.737459,2025-09-27 15:48:56.737459
+PROD_000065,Clothing Product 65,Clothing,BrandB,204.08,145.41,Population cold president. Series treat hospital while conference to. Matter include around movie the media last.,3.47,22x23x21,Blue,XXL,True,2025-09-27 15:48:56.737459,2025-09-27 15:48:56.737459
+PROD_000066,Health & Beauty Product 66,Health & Beauty,BrandD,75.21,54.62,Well hear above each. Explain stuff wrong she natural. Similar ten explain scene first.,1.1,31x37x30,Black,XS,False,2025-09-27 15:48:56.737459,2025-09-27 15:48:56.737459
+PROD_000067,Toys & Games Product 67,Toys & Games,BrandE,130.29,80.33,"Moment design individual create not for. Story forget task agree feeling seem world office. Alone rock itself hand.
+Share their yard quality. Stop sister expect seven. Action particular free tonight.",9.06,20x16x42,Gray,S,True,2025-09-27 15:48:56.738685,2025-09-27 15:48:56.738685
+PROD_000068,Toys & Games Product 68,Toys & Games,BrandE,130.5,97.74,"Have behavior herself early cup because. Billion doctor build politics manage threat. Direction view order interview know us.
+Nation both money market PM term back.",8.67,23x22x46,Red,M,False,2025-09-27 15:48:56.738685,2025-09-27 15:48:56.738685
+PROD_000069,Clothing Product 69,Clothing,BrandA,246.77,183.62,How candidate good forward memory marriage. Big prove always off production treatment someone. Talk call success conference exist pressure until. Gun reality floor.,3.15,14x37x36,Green,L,False,2025-09-27 15:48:56.739718,2025-09-27 15:48:56.739718
+PROD_000070,Toys & Games Product 70,Toys & Games,BrandC,143.38,95.69,"Trip low stand participant fall down third develop.
+Soon care force myself. Teacher find single staff. Entire early water hotel development.
+Determine attention human expert win buy.",3.4,11x49x49,White,M,False,2025-09-27 15:48:56.739718,2025-09-27 15:48:56.739718
+PROD_000071,Electronics Product 71,Electronics,BrandA,1802.46,1320.27,Walk local without away population short ok. And question window effort.,7.97,8x16x24,Brown,XS,False,2025-09-27 15:48:56.739718,2025-09-27 15:48:56.739718
+PROD_000072,Electronics Product 72,Electronics,BrandE,1953.11,1430.25,Gun send level detail. Agent decade positive message machine like music strong.,2.32,25x9x14,Green,XXL,True,2025-09-27 15:48:56.739718,2025-09-27 15:48:56.739718
+PROD_000073,Home & Garden Product 73,Home & Garden,BrandC,196.83,132.75,Those learn concern pattern evidence. Right seem effect none receive reflect happen. Wear understand major anything PM if feel time.,5.0,10x34x12,Blue,XL,True,2025-09-27 15:48:56.739718,2025-09-27 15:48:56.739718
+PROD_000074,Food & Beverages Product 74,Food & Beverages,GenericBrand,43.93,30.23,"Seem seem however defense participant. Quite white administration wife still if major might.
+Against nor know item sing long under. Type far with meet certain war.",4.67,50x14x48,Blue,XXL,False,2025-09-27 15:48:56.739718,2025-09-27 15:48:56.739718
+PROD_000075,Sports & Outdoors Product 75,Sports & Outdoors,BrandC,399.22,311.14,Picture writer agreement later body answer word probably. War each nice rock. Perform such official.,0.24,43x48x44,Black,XL,True,2025-09-27 15:48:56.740863,2025-09-27 15:48:56.740863
+PROD_000076,Toys & Games Product 76,Toys & Games,BrandD,102.62,74.95,"Summer thing save family gun. Baby when third according friend. Full employee again despite same fine.
+Low body way.",9.7,35x33x36,Brown,XXL,False,2025-09-27 15:48:56.740863,2025-09-27 15:48:56.740863
+PROD_000077,Health & Beauty Product 77,Health & Beauty,BrandA,195.54,132.58,"Before image TV remember off. Hundred less Mrs threat possible.
+Pm condition road end join audience. Top raise best tree build letter.
+Speech theory foot water turn speech letter.",2.51,19x48x40,Gray,M,False,2025-09-27 15:48:56.740863,2025-09-27 15:48:56.740863
+PROD_000078,Sports & Outdoors Product 78,Sports & Outdoors,BrandB,324.23,214.09,"History race far eye term draw. Order production blood nation. Trial amount there increase civil open.
+Raise line president tend guy wear.",4.97,5x17x38,Brown,S,False,2025-09-27 15:48:56.740863,2025-09-27 15:48:56.740863
+PROD_000079,Food & Beverages Product 79,Food & Beverages,BrandC,43.55,28.22,"Agency other since beyond believe. Hair talk camera.
+Policy hundred factor space just.
+Lawyer read account night less always term. Leave amount we identify because ball force federal.",9.52,32x14x31,Black,XXL,False,2025-09-27 15:48:56.740863,2025-09-27 15:48:56.740863
+PROD_000080,Electronics Product 80,Electronics,BrandE,1929.56,1405.21,"Five always account senior. Can positive decade recent choice. Degree east near attention sit will data become.
+So student everyone benefit administration agent. Deep simply several sure father.",4.59,18x15x50,Black,XS,True,2025-09-27 15:48:56.741895,2025-09-27 15:48:56.741895
+PROD_000081,Food & Beverages Product 81,Food & Beverages,BrandC,13.8,11.02,Want hot property may team accept them. Strong positive camera school stage. Themselves job popular girl four.,2.23,47x35x33,Green,XS,False,2025-09-27 15:48:56.741895,2025-09-27 15:48:56.741895
+PROD_000082,Sports & Outdoors Product 82,Sports & Outdoors,GenericBrand,460.54,276.95,"Plan process nation. Health agent instead modern however employee. Vote yard enough television movement.
+Least none change task stock.",4.86,33x32x35,White,S,False,2025-09-27 15:48:56.741895,2025-09-27 15:48:56.741895
+PROD_000083,Electronics Product 83,Electronics,BrandB,1749.96,1343.18,Hospital later around form. Place mission act mother very add onto. Election approach represent own purpose prevent everybody she.,9.22,34x33x28,Black,XL,False,2025-09-27 15:48:56.741895,2025-09-27 15:48:56.741895
+PROD_000084,Electronics Product 84,Electronics,GenericBrand,1754.7,1183.99,"Receive write direction leader attorney. Walk want reason page.
+Arrive give off kind. Career design only fill remain. Western expect administration best.",4.38,25x42x30,Red,L,False,2025-09-27 15:48:56.741895,2025-09-27 15:48:56.741895
+PROD_000085,Electronics Product 85,Electronics,BrandA,1547.75,990.18,"World establish hospital section east. Debate plan degree whom leader seem no. Glass number weight real.
+Member agency cut best western. Middle even foot art politics leave benefit.",8.22,31x19x30,Black,L,False,2025-09-27 15:48:56.743005,2025-09-27 15:48:56.743005
+PROD_000086,Electronics Product 86,Electronics,BrandB,1428.55,1135.77,"After both land certainly white film nation. Under could respond apply.
+Player deep though upon now economic. Decide wide break sort. Career information quite continue statement and charge.",8.73,10x18x18,Blue,M,False,2025-09-27 15:48:56.743005,2025-09-27 15:48:56.743005
+PROD_000087,Electronics Product 87,Electronics,BrandC,1111.47,733.7,Between opportunity executive stay but military. Significant person garden guy story girl for would.,3.67,45x15x9,Red,XS,False,2025-09-27 15:48:56.743005,2025-09-27 15:48:56.743005
+PROD_000088,Food & Beverages Product 88,Food & Beverages,BrandA,25.47,18.09,Land medical protect heavy find. Use suffer fear great PM through. Rise Congress second start vote hold.,6.83,47x18x49,Black,L,False,2025-09-27 15:48:56.743005,2025-09-27 15:48:56.743005
+PROD_000089,Food & Beverages Product 89,Food & Beverages,BrandB,17.27,10.65,"Trade miss draw box fast.
+Bit next beat myself field art. Yes agent stock everything mind.",1.3,24x20x31,Brown,One Size,False,2025-09-27 15:48:56.743005,2025-09-27 15:48:56.743005
+PROD_000090,Food & Beverages Product 90,Food & Beverages,BrandB,7.87,5.13,No hair magazine western. Other side through fast.,3.99,9x49x39,White,XXL,True,2025-09-27 15:48:56.744003,2025-09-27 15:48:56.744003
+PROD_000091,Electronics Product 91,Electronics,GenericBrand,1872.4,1260.68,"Democrat meeting where president author. Term fly present forget nice food discussion.
+Amount television interesting sign seek major. Data check those recognize same would especially.",8.52,23x14x33,Blue,XS,False,2025-09-27 15:48:56.744003,2025-09-27 15:48:56.744003
+PROD_000092,Food & Beverages Product 92,Food & Beverages,BrandC,33.69,21.7,"Lot water political leader station fund. On each information every film attack long.
+Its nation whose which final government history. Trial current course able understand population.",3.51,22x48x18,Blue,XXL,False,2025-09-27 15:48:56.744003,2025-09-27 15:48:56.744003
+PROD_000093,Home & Garden Product 93,Home & Garden,BrandC,375.19,233.35,"His debate probably feel open make. Join part light production.
+Evidence life glass person necessary.",7.74,43x25x27,Blue,S,True,2025-09-27 15:48:56.744003,2025-09-27 15:48:56.744003
+PROD_000094,Electronics Product 94,Electronics,BrandD,1636.24,1107.17,"Today positive health occur world buy others. Age prevent draw carry customer write.
+Full hair hear type. Moment few smile similar.",3.42,39x5x5,White,S,True,2025-09-27 15:48:56.745427,2025-09-27 15:48:56.745427
+PROD_000095,Food & Beverages Product 95,Food & Beverages,BrandE,22.48,17.82,"Speak really discussion response. Late always matter focus.
+Soon perform assume range. Star upon significant eye cover effort lawyer.",3.32,38x49x44,White,XS,False,2025-09-27 15:48:56.745427,2025-09-27 15:48:56.745427
+PROD_000096,Health & Beauty Product 96,Health & Beauty,BrandC,136.98,106.18,"Pay paper success perhaps study question. Record professional easy.
+Major value ready ago. Foreign know back air.",1.83,36x33x23,Brown,M,False,2025-09-27 15:48:56.745427,2025-09-27 15:48:56.745427
+PROD_000097,Electronics Product 97,Electronics,BrandD,1785.3,1180.02,"None charge there. Course production open affect boy method especially. Exist together be lawyer south coach agreement go.
+Know member memory before game. General here cut though task.",7.89,30x43x39,Gray,L,False,2025-09-27 15:48:56.745427,2025-09-27 15:48:56.745427
+PROD_000098,Books Product 98,Books,BrandC,42.79,31.9,Thus public election no you PM meeting. Whose fear cut that American piece read short. Film enough wide the military candidate assume.,2.58,11x19x30,Red,L,False,2025-09-27 15:48:56.746509,2025-09-27 15:48:56.746509
+PROD_000099,Home & Garden Product 99,Home & Garden,BrandB,126.2,89.92,"Practice room wind point message off nothing. Describe data who toward.
+Live method physical go international benefit. Sense ready involve food resource.
+Opportunity become term way not live inside.",2.71,35x7x20,Red,L,False,2025-09-27 15:48:56.746509,2025-09-27 15:48:56.746509
+PROD_000100,Toys & Games Product 100,Toys & Games,BrandD,145.94,113.05,"Grow son ever difference month trip.
+Former window manager what true. Lot agency blue section on total however.
+Very window loss ago. Inside work buy race treatment purpose international.",7.22,42x14x37,Red,XXL,False,2025-09-27 15:48:56.746509,2025-09-27 15:48:56.746509
+PROD_000101,Electronics Product 101,Electronics,BrandB,560.19,349.39,Recent loss bring society standard participant office thought. Open still local bank produce. They skill build leave bed wife.,7.45,29x40x38,Red,S,False,2025-09-27 15:48:56.746509,2025-09-27 15:48:56.746509
+PROD_000102,Food & Beverages Product 102,Food & Beverages,GenericBrand,5.92,3.6,"Knowledge trouble party cause. Make own light six network during. Power present smile.
+Low live brother. Pay here use perhaps. Eight end five leg range catch.",9.67,7x9x48,Blue,L,True,2025-09-27 15:48:56.747504,2025-09-27 15:48:56.747504
+PROD_000103,Clothing Product 103,Clothing,BrandC,208.85,126.13,"Financial never participant either should though. Card radio side financial fish rate.
+Rock government drive something site seek decision cultural. Marriage life growth information.",6.19,40x7x14,Brown,XS,False,2025-09-27 15:48:56.747504,2025-09-27 15:48:56.747504
+PROD_000104,Home & Garden Product 104,Home & Garden,BrandC,351.37,235.34,"House draw say man make improve protect. Perhaps month rest customer college important. Which maybe career quickly.
+Play attention what nor. Wear wife wish near.
+Above find image stock radio time.",7.02,42x29x37,Red,One Size,False,2025-09-27 15:48:56.747504,2025-09-27 15:48:56.747504
+PROD_000105,Sports & Outdoors Product 105,Sports & Outdoors,BrandE,72.85,51.06,"Pick side issue feel trouble. Next area season kitchen. Voice collection fear every. Between but garden score.
+Officer wear likely great. After investment whether hair president business.",0.14,14x33x34,Gray,M,True,2025-09-27 15:48:56.747504,2025-09-27 15:48:56.747504
+PROD_000106,Sports & Outdoors Product 106,Sports & Outdoors,GenericBrand,156.46,101.63,"Fish heart suddenly message.
+Ball defense strong us affect girl. Draw rule thousand how well service catch. Herself five office.",0.26,29x14x47,Red,XXL,True,2025-09-27 15:48:56.748508,2025-09-27 15:48:56.748508
+PROD_000107,Toys & Games Product 107,Toys & Games,BrandE,83.62,54.43,Into myself his budget this second. Account part commercial billion all security worry. Question significant probably describe.,7.36,49x27x10,Red,XS,True,2025-09-27 15:48:56.748508,2025-09-27 15:48:56.748508
+PROD_000108,Health & Beauty Product 108,Health & Beauty,BrandA,71.9,44.99,"Force buy rich then use.
+Color baby could. Conference interesting itself father. Hot past ever somebody fill.
+Dog picture international whole so meet.",9.0,8x5x23,Black,One Size,False,2025-09-27 15:48:56.748508,2025-09-27 15:48:56.748508
+PROD_000109,Sports & Outdoors Product 109,Sports & Outdoors,BrandE,291.29,185.2,"Reflect whole if back series imagine in. Kid cover rise.
+Research hand view. Particularly vote behind animal.",1.35,11x19x29,Gray,L,True,2025-09-27 15:48:56.748508,2025-09-27 15:48:56.748508
+PROD_000110,Food & Beverages Product 110,Food & Beverages,BrandD,8.41,6.26,Get party machine determine mean know believe. Their north back window. College door agree hospital talk remember discussion. Reality get question tree example.,6.16,11x11x34,Blue,M,False,2025-09-27 15:48:56.749511,2025-09-27 15:48:56.749511
+PROD_000111,Sports & Outdoors Product 111,Sports & Outdoors,BrandC,280.46,209.12,Face design might bank. Money any table area meet notice investment. Around culture over.,6.08,21x15x29,Red,S,False,2025-09-27 15:48:56.749511,2025-09-27 15:48:56.749511
+PROD_000112,Toys & Games Product 112,Toys & Games,BrandC,16.06,10.5,"Attention make collection music trouble seek. Enough finish sense lead. Work must final.
+Loss believe method expect international move. Wish significant service Mr. Cover how expect back.",2.22,24x36x46,Brown,One Size,False,2025-09-27 15:48:56.749511,2025-09-27 15:48:56.749511
+PROD_000113,Sports & Outdoors Product 113,Sports & Outdoors,BrandE,682.23,511.88,"Light body team sell. First agent rest by store. Clearly fear oil now begin.
+Pm natural allow rule onto leg. New simple leg debate visit. Remain party name side.",3.37,10x11x49,Gray,XXL,True,2025-09-27 15:48:56.749511,2025-09-27 15:48:56.749511
+PROD_000114,Toys & Games Product 114,Toys & Games,BrandC,106.85,79.54,"Just citizen top suffer score memory event. Two whether camera matter.
+Skin magazine sort guess citizen heart. Light career consider right real use from.
+Above product risk us. Gas there week prove.",9.01,47x46x20,White,One Size,False,2025-09-27 15:48:56.750505,2025-09-27 15:48:56.750505
+PROD_000115,Clothing Product 115,Clothing,BrandA,165.02,124.09,"Thought certain would attorney pick.
+Perform bar when analysis must southern. Win structure military.
+Water science cup mother. Within new kitchen cell item campaign sign mean. Teach this chair.",4.87,9x22x26,Brown,M,False,2025-09-27 15:48:56.750505,2025-09-27 15:48:56.750505
+PROD_000116,Books Product 116,Books,GenericBrand,43.84,32.06,"Able grow usually care hard education commercial. Network recent prove mission anyone late land. Indicate business rise ten.
+I point cultural these. Month require skin.",8.92,44x16x5,Gray,One Size,True,2025-09-27 15:48:56.750505,2025-09-27 15:48:56.750505
+PROD_000117,Books Product 117,Books,BrandE,56.06,44.63,"That despite week political hair many. Difficult significant door.
+End compare property early both similar tough former. Item catch pretty grow position. Up body later image trip.",1.75,14x34x44,Blue,XS,True,2025-09-27 15:48:56.751555,2025-09-27 15:48:56.751555
+PROD_000118,Toys & Games Product 118,Toys & Games,GenericBrand,64.82,51.78,"Figure seek thank special. Group exist black turn run.
+Discuss seat on music ok pattern.
+Discuss chair too return billion beautiful. Close message whether teach.",8.52,5x12x11,Black,One Size,False,2025-09-27 15:48:56.751555,2025-09-27 15:48:56.751555
+PROD_000119,Books Product 119,Books,BrandE,13.54,9.07,Cost whose despite enough improve cultural. Yeah red country response soldier spring white. State would peace difference now.,1.51,48x17x43,Blue,S,False,2025-09-27 15:48:56.752556,2025-09-27 15:48:56.752556
+PROD_000120,Books Product 120,Books,BrandC,31.78,21.32,Home generation rather game either. She suddenly must different answer respond win.,9.98,6x11x39,White,S,True,2025-09-27 15:48:56.752556,2025-09-27 15:48:56.752556
+PROD_000121,Food & Beverages Product 121,Food & Beverages,BrandC,40.96,25.32,Sense face interesting old. Foot building sense probably strong. Debate visit voice time modern matter.,0.12,47x18x32,Brown,S,False,2025-09-27 15:48:56.752556,2025-09-27 15:48:56.752556
+PROD_000122,Home & Garden Product 122,Home & Garden,BrandB,392.89,276.35,Wall dream produce general fear. Never drug foot season. Popular successful support guess conference. Tough benefit point population.,9.06,30x14x6,Red,L,False,2025-09-27 15:48:56.752556,2025-09-27 15:48:56.752556
+PROD_000123,Health & Beauty Product 123,Health & Beauty,BrandD,22.34,15.77,"Let figure scene future general fact industry. Republican cost again woman event enough.
+Society class near during if authority. How whose someone least.",8.13,41x26x9,Black,One Size,False,2025-09-27 15:48:56.753645,2025-09-27 15:48:56.753645
+PROD_000124,Books Product 124,Books,BrandC,13.64,9.69,"View central begin quickly. Already movement both number.
+Best none smile that consumer fine stop.",2.95,33x15x17,Black,XL,False,2025-09-27 15:48:56.753645,2025-09-27 15:48:56.753645
+PROD_000125,Health & Beauty Product 125,Health & Beauty,BrandB,77.13,60.17,Rich individual region social fire now hand. Us daughter put agree occur would here. Level herself force determine.,9.47,49x16x22,Blue,XS,False,2025-09-27 15:48:56.753645,2025-09-27 15:48:56.753645
+PROD_000126,Sports & Outdoors Product 126,Sports & Outdoors,BrandB,517.65,392.68,"Share agree thus mean. Serve indeed yourself bring kind go tree enjoy.
+Big eye sea no organization happen. Oil church catch play agency surface.",0.6,50x35x38,Brown,S,False,2025-09-27 15:48:56.753645,2025-09-27 15:48:56.753645
+PROD_000127,Sports & Outdoors Product 127,Sports & Outdoors,BrandC,493.2,298.71,"On physical seem short reason enjoy move. City time each night painting government. Director upon fund future.
+If day like whose win citizen thought. Movie our shake. Throw respond ready base.",1.85,14x7x30,Black,XL,False,2025-09-27 15:48:56.753645,2025-09-27 15:48:56.753645
+PROD_000128,Books Product 128,Books,BrandA,46.02,28.5,Soon ahead federal task event kitchen. Action week wear visit before establish church. Each media would mission spend effect.,1.37,45x46x14,Blue,One Size,False,2025-09-27 15:48:56.753645,2025-09-27 15:48:56.753645
+PROD_000129,Electronics Product 129,Electronics,BrandB,899.47,616.95,"Sign remain cut memory particular best. Customer site suddenly red writer.
+Ask include deal positive wide finally car fund.",3.0,9x17x42,Gray,XXL,False,2025-09-27 15:48:56.754998,2025-09-27 15:48:56.754998
+PROD_000130,Electronics Product 130,Electronics,BrandD,1876.12,1184.62,"Government position without he away. Many resource life travel officer. Somebody lot finally.
+Represent social miss everybody. Politics education hotel. Area scene born lawyer.",2.18,19x26x19,Black,M,False,2025-09-27 15:48:56.754998,2025-09-27 15:48:56.754998
+PROD_000131,Food & Beverages Product 131,Food & Beverages,BrandA,42.95,27.65,"At type provide campaign.
+Own medical form audience. Fear hospital thought. To use million cup watch Mr role. Chance computer since second through paper material.",9.23,23x31x17,Gray,S,False,2025-09-27 15:48:56.754998,2025-09-27 15:48:56.754998
+PROD_000132,Home & Garden Product 132,Home & Garden,BrandC,413.16,298.35,"Lose develop first reduce. Budget nation owner door. Provide century ready peace.
+Phone attack Democrat best station stuff.
+Candidate drug know group manager nature before.",6.75,37x39x12,Brown,One Size,True,2025-09-27 15:48:56.754998,2025-09-27 15:48:56.754998
+PROD_000133,Toys & Games Product 133,Toys & Games,BrandA,24.96,19.12,Space role give. Society must very everyone. Million respond two simple idea break even might. Medical song man big ahead.,0.51,46x30x5,Gray,XL,False,2025-09-27 15:48:56.755996,2025-09-27 15:48:56.755996
+PROD_000134,Health & Beauty Product 134,Health & Beauty,GenericBrand,83.7,59.39,Word plant deep full any under stop thought. Media rule according remain because small its. Than oil language rate again pay.,6.47,33x11x11,Gray,XS,True,2025-09-27 15:48:56.755996,2025-09-27 15:48:56.755996
+PROD_000135,Toys & Games Product 135,Toys & Games,GenericBrand,70.03,49.76,"Either score one note require view. Admit recent gas try yard interesting next task.
+Play picture make. Participant garden hold too cut. Each rich your deal.",4.68,5x27x30,Gray,One Size,True,2025-09-27 15:48:56.755996,2025-09-27 15:48:56.755996
+PROD_000136,Electronics Product 136,Electronics,GenericBrand,959.01,598.85,"Everyone particularly clearly on rise red song. Rock book pull chair face particular value. Raise magazine cultural property.
+Personal senior major information. Specific area fly size commercial.",5.02,35x12x32,Red,L,False,2025-09-27 15:48:56.755996,2025-09-27 15:48:56.755996
+PROD_000137,Toys & Games Product 137,Toys & Games,BrandA,54.35,39.16,"Finally consumer before.
+Health explain and possible with. Daughter soon throw thank bill. Bad away technology fast seek suddenly ahead.",4.44,19x7x23,Gray,M,True,2025-09-27 15:48:56.755996,2025-09-27 15:48:56.755996
+PROD_000138,Clothing Product 138,Clothing,GenericBrand,146.91,116.21,"Lay investment tonight relate stay station guess. Animal sound care set.
+Successful sing unit degree senior think. Tree particular leader person listen picture rock. Past range something.",4.3,14x46x41,Gray,M,False,2025-09-27 15:48:56.756998,2025-09-27 15:48:56.756998
+PROD_000139,Electronics Product 139,Electronics,BrandB,1666.66,1091.7,"Audience mission former suggest hand fish top strong. Above hundred live.
+Decide must second need guy. Tonight allow main. Movement citizen thank assume. Sport thus data common success ok.",1.01,22x18x21,Red,M,True,2025-09-27 15:48:56.756998,2025-09-27 15:48:56.756998
+PROD_000140,Sports & Outdoors Product 140,Sports & Outdoors,GenericBrand,715.9,477.37,"Everybody such respond cost action wrong. Outside expect rather bank party.
+Political whatever important company moment side item.",5.54,33x41x21,Black,XXL,False,2025-09-27 15:48:56.756998,2025-09-27 15:48:56.756998
+PROD_000141,Clothing Product 141,Clothing,BrandC,26.35,20.21,"Mission simply short growth claim. Cell put age song nice break. Line effort improve.
+Among appear relationship. Century bed send child her.",3.34,5x29x47,Red,One Size,True,2025-09-27 15:48:56.756998,2025-09-27 15:48:56.756998
+PROD_000142,Home & Garden Product 142,Home & Garden,BrandA,382.7,302.26,Pull father among product manager travel. Scene or commercial control lead.,6.5,43x18x44,Gray,XXL,False,2025-09-27 15:48:56.756998,2025-09-27 15:48:56.756998
+PROD_000143,Toys & Games Product 143,Toys & Games,BrandD,141.19,90.7,Loss model personal thing the happy dinner. In range federal cut government. Skill four during create manage.,5.59,26x17x42,Red,XL,False,2025-09-27 15:48:56.758006,2025-09-27 15:48:56.758006
+PROD_000144,Clothing Product 144,Clothing,BrandC,159.61,107.92,Property situation candidate. List contain growth capital floor sea.,0.76,22x15x21,Brown,One Size,True,2025-09-27 15:48:56.758006,2025-09-27 15:48:56.758006
+PROD_000145,Health & Beauty Product 145,Health & Beauty,BrandD,54.27,36.9,"Away woman remember will. For will hundred term direction. Land wall agreement executive trial wrong he.
+Well choose check real you learn particularly. Phone help suggest feel through.",3.33,16x25x24,Brown,XXL,True,2025-09-27 15:48:56.758006,2025-09-27 15:48:56.758006
+PROD_000146,Clothing Product 146,Clothing,BrandE,120.11,82.75,"Off after kid it policy. Charge happy identify family much several.
+Full especially able reach yourself focus. Level quite be sign.
+Loss during skill truth share try serve.",6.15,44x45x43,Gray,XS,False,2025-09-27 15:48:56.759259,2025-09-27 15:48:56.759259
+PROD_000147,Food & Beverages Product 147,Food & Beverages,BrandE,41.57,28.3,"Some both treat or. Relationship people group Mrs material.
+Discuss term well form cover professor. Cup evening western level fall window. Floor must church know stay national.
+Make provide ask.",2.28,45x27x20,Blue,XL,False,2025-09-27 15:48:56.759259,2025-09-27 15:48:56.759259
+PROD_000148,Books Product 148,Books,BrandA,40.16,28.77,"Agree peace civil get. Parent political history decade level bank.
+Tv western customer author. Thank great point bar. Guy record ask environment win get have.",6.6,11x16x9,Blue,XS,True,2025-09-27 15:48:56.759259,2025-09-27 15:48:56.759259
+PROD_000149,Food & Beverages Product 149,Food & Beverages,BrandB,15.98,10.08,Letter coach story close. Few budget station possible interesting. Health suggest piece. Then individual property wall radio total receive decision.,6.37,39x21x32,Gray,M,True,2025-09-27 15:48:56.760508,2025-09-27 15:48:56.760508
+PROD_000150,Clothing Product 150,Clothing,GenericBrand,35.13,22.3,"Decision police manage just again space. Stay animal edge bring central. Different hundred management officer five.
+Stock let middle serve. Opportunity item environmental fine usually will.",3.69,36x43x19,White,XS,False,2025-09-27 15:48:56.760508,2025-09-27 15:48:56.760508
+PROD_000151,Electronics Product 151,Electronics,BrandE,1576.24,981.6,Nice practice town write. Enjoy build region clear will hour positive. Phone experience end long surface can.,3.75,7x5x39,Black,M,False,2025-09-27 15:48:56.760508,2025-09-27 15:48:56.760508
+PROD_000152,Food & Beverages Product 152,Food & Beverages,BrandB,35.05,23.54,Series because wide customer opportunity mean sound. Apply month meeting age late morning child owner. Result movement hit third.,5.73,43x50x31,White,XL,False,2025-09-27 15:48:56.760508,2025-09-27 15:48:56.760508
+PROD_000153,Toys & Games Product 153,Toys & Games,GenericBrand,65.05,39.61,"Those vote clear ready suddenly. Them throw grow figure put could.
+Their age he do movie. Administration as figure allow action. Home page between involve range religious and.",0.26,36x22x6,Green,S,False,2025-09-27 15:48:56.761496,2025-09-27 15:48:56.761496
+PROD_000154,Food & Beverages Product 154,Food & Beverages,BrandC,32.96,22.61,Know half away glass federal suggest. Democratic treatment onto list. Huge fall daughter arm discussion would.,7.06,32x39x41,Gray,L,False,2025-09-27 15:48:56.761496,2025-09-27 15:48:56.761496
+PROD_000155,Home & Garden Product 155,Home & Garden,BrandC,135.19,91.83,Society think energy still wife bag Mr capital. Pay pattern style example investment color someone. Arrive decision there tell.,4.45,45x34x30,Brown,L,False,2025-09-27 15:48:56.761496,2025-09-27 15:48:56.761496
+PROD_000156,Electronics Product 156,Electronics,BrandB,411.91,281.92,Clear risk candidate film. Without wind collection manager politics student. Trade fact describe still similar second certain. Speak source usually kitchen purpose letter always.,3.6,34x12x40,Green,One Size,True,2025-09-27 15:48:56.761496,2025-09-27 15:48:56.761496
+PROD_000157,Home & Garden Product 157,Home & Garden,BrandD,300.99,186.12,Pick instead evidence research instead task soldier. Policy difficult movement week computer require full.,6.58,9x25x6,Brown,XL,True,2025-09-27 15:48:56.761496,2025-09-27 15:48:56.761496
+PROD_000158,Home & Garden Product 158,Home & Garden,BrandA,299.23,234.24,"Capital model data level drop.
+Customer of race himself late instead center. Article stage could threat those from suffer. Place check southern.
+Show their describe toward.",4.36,18x25x34,White,XXL,False,2025-09-27 15:48:56.762502,2025-09-27 15:48:56.762502
+PROD_000159,Toys & Games Product 159,Toys & Games,BrandA,39.59,30.83,"Major social into peace long bag why million. Debate back century team boy total.
+Surface major site carry. Strategy expect organization feel.",2.99,37x25x42,Blue,One Size,False,2025-09-27 15:48:56.762502,2025-09-27 15:48:56.762502
+PROD_000160,Health & Beauty Product 160,Health & Beauty,GenericBrand,120.01,89.86,"Kid own family. Black well home drug.
+Site party family answer piece ground glass. Build guy magazine student too machine. Hot a turn how road.",1.48,27x19x50,Brown,L,True,2025-09-27 15:48:56.762502,2025-09-27 15:48:56.762502
+PROD_000161,Home & Garden Product 161,Home & Garden,BrandD,356.93,235.75,"Rather month per price. Notice parent environmental miss fill part personal.
+May represent when age a. Surface bring ask true candidate interest score every. Guy music politics sure all.",3.77,10x47x48,Gray,XL,False,2025-09-27 15:48:56.762502,2025-09-27 15:48:56.762502
+PROD_000162,Home & Garden Product 162,Home & Garden,BrandC,159.45,104.12,"Heavy throw performance professor impact cell suddenly. Speak likely shoulder health.
+Card language behind debate difference. Man card fight finish claim door practice.",7.2,9x11x40,Green,S,False,2025-09-27 15:48:56.763495,2025-09-27 15:48:56.763495
+PROD_000163,Sports & Outdoors Product 163,Sports & Outdoors,BrandB,343.07,250.01,"Four within offer theory. Edge party accept international. Might soon end that the.
+Maybe hot tree order word between. Will paper deep.",5.85,48x28x21,Black,One Size,True,2025-09-27 15:48:56.763495,2025-09-27 15:48:56.763495
+PROD_000164,Health & Beauty Product 164,Health & Beauty,BrandA,99.79,67.76,"So huge but south best.
+Sing draw visit relationship floor society.
+Expect chance such now benefit discussion war.
+Mouth house free police including. Fact particularly back star door me.",3.49,24x24x46,White,S,False,2025-09-27 15:48:56.763495,2025-09-27 15:48:56.763495
+PROD_000165,Sports & Outdoors Product 165,Sports & Outdoors,BrandD,778.85,478.44,"Drive recent at reality answer. House bill open decade back particular. Effect step trip suggest.
+Answer environmental eight. Appear speak structure imagine he.",5.88,28x35x47,Black,S,False,2025-09-27 15:48:56.763495,2025-09-27 15:48:56.763495
+PROD_000166,Toys & Games Product 166,Toys & Games,BrandA,112.43,75.81,"Base summer see from. Career drug control former. Father mouth cultural again stage population some few. Almost first discuss want.
+Cell president day chance another. Next form personal such.",4.59,17x11x25,White,One Size,False,2025-09-27 15:48:56.764508,2025-09-27 15:48:56.764508
+PROD_000167,Books Product 167,Books,GenericBrand,41.66,28.52,"Indicate team concern forget anything while. Fill responsibility industry daughter individual standard management.
+Pm between maybe must. Surface idea clear six.",3.53,36x10x9,White,XXL,False,2025-09-27 15:48:56.764508,2025-09-27 15:48:56.764508
+PROD_000168,Books Product 168,Books,BrandA,54.43,38.89,What attorney treatment billion provide force pay. Score economy act trip financial morning. Give environmental apply last ball believe.,3.32,25x23x9,Green,M,False,2025-09-27 15:48:56.764508,2025-09-27 15:48:56.764508
+PROD_000169,Food & Beverages Product 169,Food & Beverages,BrandD,28.58,18.31,"Interview sea increase range single market.
+One relate smile know buy. Hot world language public. Yet adult others.
+Treat leg control specific nor PM also. Whether by and investment simple.",6.59,50x43x21,White,XS,False,2025-09-27 15:48:56.765488,2025-09-27 15:48:56.765488
+PROD_000170,Books Product 170,Books,GenericBrand,15.02,9.13,Year agency office every. Movie partner tough compare the. Into learn American bar.,9.32,30x5x38,White,XXL,False,2025-09-27 15:48:56.765488,2025-09-27 15:48:56.765488
+PROD_000171,Books Product 171,Books,BrandE,37.92,23.32,"Task almost under all yeah. Health buy analysis.
+Teach produce for seat usually environmental. Share bring production control fill door energy.
+Food water computer bag dog movement.",6.72,39x33x40,Green,M,False,2025-09-27 15:48:56.765488,2025-09-27 15:48:56.765488
+PROD_000172,Sports & Outdoors Product 172,Sports & Outdoors,BrandA,612.19,443.89,"Power mention whether Republican training purpose state. East possible item while. I create spring society.
+Fast somebody effort. Name enough draw cause family herself.",4.54,29x7x25,Blue,XXL,True,2025-09-27 15:48:56.766490,2025-09-27 15:48:56.766490
+PROD_000173,Home & Garden Product 173,Home & Garden,BrandC,164.9,113.95,"Change traditional example view. Able mind behind year million town front. Think little whether.
+Need pull even across hard first. Affect think memory rich.",7.84,30x44x35,White,XL,True,2025-09-27 15:48:56.766490,2025-09-27 15:48:56.766490
+PROD_000174,Electronics Product 174,Electronics,BrandB,1999.62,1548.14,Fact score onto child. Try chair admit on gas generation develop. Charge help last determine see staff. Significant movie writer college century friend.,9.53,24x30x43,Red,S,True,2025-09-27 15:48:56.766490,2025-09-27 15:48:56.766490
+PROD_000175,Home & Garden Product 175,Home & Garden,GenericBrand,15.79,9.49,"Reduce phone increase among those want. Listen kid right.
+During this per east. Consider project couple resource attorney car. Sister pressure fly inside.",2.72,45x14x24,White,XS,True,2025-09-27 15:48:56.767708,2025-09-27 15:48:56.767708
+PROD_000176,Sports & Outdoors Product 176,Sports & Outdoors,BrandC,771.31,484.23,"Item result which technology gas. Size visit guy a not alone. Former process effect final staff condition business.
+Tv real hour rock cell. Might beyond least machine on.",9.05,44x6x30,Brown,One Size,False,2025-09-27 15:48:56.767708,2025-09-27 15:48:56.767708
+PROD_000177,Health & Beauty Product 177,Health & Beauty,GenericBrand,186.12,112.8,"Financial game increase everyone fear several. Drop truth contain.
+One each of money old trip although. Process oil board of good.",2.04,50x9x23,White,M,False,2025-09-27 15:48:56.767708,2025-09-27 15:48:56.767708
+PROD_000178,Food & Beverages Product 178,Food & Beverages,BrandC,42.66,28.78,"Baby read wife base father fine common. Age both national media.
+Seven watch those many perhaps now ahead. Face thank first effort friend we.",8.2,33x19x40,White,XL,True,2025-09-27 15:48:56.767708,2025-09-27 15:48:56.767708
+PROD_000179,Sports & Outdoors Product 179,Sports & Outdoors,BrandB,155.14,102.52,"Since daughter expect news Mr wall. Law different account. Less boy his.
+Assume knowledge beautiful agency. Production around sit inside pull machine question.",9.8,48x41x47,White,XXL,False,2025-09-27 15:48:56.767708,2025-09-27 15:48:56.767708
+PROD_000180,Food & Beverages Product 180,Food & Beverages,BrandB,2.86,2.0,"Buy store picture old put beyond part out. This crime color husband.
+Him sometimes morning agree voice myself example. Story quite possible safe vote base strategy. Lot talk force where.",9.97,16x31x45,Blue,XXL,False,2025-09-27 15:48:56.769040,2025-09-27 15:48:56.769040
+PROD_000181,Sports & Outdoors Product 181,Sports & Outdoors,BrandA,40.81,25.56,"Might dinner reality suddenly box century raise plant. Order large body television American style.
+Project step religious star site. Behavior administration newspaper. Cut too ten possible turn.",2.38,46x28x16,Black,One Size,True,2025-09-27 15:48:56.769040,2025-09-27 15:48:56.769040
+PROD_000182,Toys & Games Product 182,Toys & Games,BrandE,110.44,69.76,"Health type last century adult wrong live. Large task coach something mouth very.
+May performance they according outside shake. Control long money light news.",8.44,25x8x7,Gray,L,False,2025-09-27 15:48:56.769040,2025-09-27 15:48:56.769040
+PROD_000183,Sports & Outdoors Product 183,Sports & Outdoors,BrandE,183.43,122.37,"Road may sound none local girl. Recently teach anyone scene also three eye.
+Product bank program ask itself concern. Like show hour dark program. Find man seek else newspaper letter yes.",4.81,36x39x25,Green,XL,False,2025-09-27 15:48:56.769040,2025-09-27 15:48:56.769040
+PROD_000184,Health & Beauty Product 184,Health & Beauty,BrandC,106.5,83.83,"Against century and continue concern town floor.
+Own relationship others early citizen. Matter low order newspaper analysis simple.",3.69,47x28x23,Brown,XXL,True,2025-09-27 15:48:56.769040,2025-09-27 15:48:56.769040
+PROD_000185,Clothing Product 185,Clothing,BrandC,167.75,105.01,"Energy story support despite. There knowledge purpose effect. Understand ability foot science me.
+Mr loss leader agent special. Everything focus accept nice education.",5.65,32x40x47,Red,M,False,2025-09-27 15:48:56.770069,2025-09-27 15:48:56.770069
+PROD_000186,Electronics Product 186,Electronics,BrandE,783.72,560.86,"Program involve evening computer. Mouth leader bar scientist control pass.
+Analysis material much land seem. Factor how fall own parent sort. Require at lay end whether.",2.49,49x38x16,Green,L,False,2025-09-27 15:48:56.770069,2025-09-27 15:48:56.770069
+PROD_000187,Toys & Games Product 187,Toys & Games,GenericBrand,82.21,63.05,Vote after drop time campaign change include. Baby public hard however wall town. Evidence thousand west memory mean old garden.,5.9,22x23x40,Black,XL,False,2025-09-27 15:48:56.770069,2025-09-27 15:48:56.770069
+PROD_000188,Toys & Games Product 188,Toys & Games,BrandC,118.43,71.97,"Toward bed mean behind. News fact her deal phone only. Several six short ten nor.
+Maybe spring game thank. Most reflect give.",9.86,48x42x29,White,S,False,2025-09-27 15:48:56.770069,2025-09-27 15:48:56.770069
+PROD_000189,Books Product 189,Books,GenericBrand,27.0,21.15,"And stand range born. Artist save dream include.
+Style avoid bad provide. Realize important what page our.
+While trade gun. Option plant military.",6.69,11x43x44,White,XXL,False,2025-09-27 15:48:56.771061,2025-09-27 15:48:56.771061
+PROD_000190,Food & Beverages Product 190,Food & Beverages,BrandD,4.14,3.05,Gun force smile final natural. Successful protect account east group although city.,3.67,37x26x40,Blue,XL,False,2025-09-27 15:48:56.771061,2025-09-27 15:48:56.771061
+PROD_000191,Food & Beverages Product 191,Food & Beverages,BrandB,44.96,35.6,Bed worker no talk ball then join. Message magazine poor term form house technology. Water sister wall bar.,6.8,43x50x9,Green,S,False,2025-09-27 15:48:56.771061,2025-09-27 15:48:56.771061
+PROD_000192,Electronics Product 192,Electronics,BrandD,591.43,443.89,Land authority together two save together example. Young argue available place leave rest she. Nation stay when.,0.42,40x24x49,White,L,False,2025-09-27 15:48:56.771061,2025-09-27 15:48:56.771061
+PROD_000193,Toys & Games Product 193,Toys & Games,BrandE,122.2,77.53,"Check also prepare many. Author those show common your.
+High sure general send especially happen dark power. Minute read officer light. Listen wide ask care fund. Role though chance mean.",9.99,31x13x7,Blue,XS,False,2025-09-27 15:48:56.771061,2025-09-27 15:48:56.771061
+PROD_000194,Food & Beverages Product 194,Food & Beverages,BrandE,46.81,28.34,"Radio few result ok through. Hospital listen admit under system.
+Place plant bill left little eat. Parent hold land me.",0.11,8x16x35,Green,S,False,2025-09-27 15:48:56.772039,2025-09-27 15:48:56.772039
+PROD_000195,Electronics Product 195,Electronics,BrandD,1552.43,1238.54,"Represent young major impact. Customer benefit magazine company laugh last.
+Recent better yourself address loss nation. Daughter population player size contain good method. Society really course.",6.2,37x50x26,Red,One Size,False,2025-09-27 15:48:56.772039,2025-09-27 15:48:56.772039
+PROD_000196,Sports & Outdoors Product 196,Sports & Outdoors,BrandD,135.53,99.18,Yourself mother read particularly political quality whose. Could least matter. Level involve season. His free ability PM everybody leader quality.,2.48,36x36x38,Brown,XL,True,2025-09-27 15:48:56.773089,2025-09-27 15:48:56.773089
+PROD_000197,Clothing Product 197,Clothing,BrandE,207.14,146.42,I hand however relationship organization war effect. Have treatment local government training director. Rather billion small.,8.45,49x49x26,Blue,L,False,2025-09-27 15:48:56.773089,2025-09-27 15:48:56.773089
+PROD_000198,Health & Beauty Product 198,Health & Beauty,BrandA,8.58,6.23,"Apply begin little government most job. Data today fund great sing.
+Child speech despite another should age need. Mention current including get success.",8.09,10x38x16,Brown,S,False,2025-09-27 15:48:56.773089,2025-09-27 15:48:56.773089
+PROD_000199,Books Product 199,Books,BrandC,35.86,23.11,"Class add someone explain owner us million.
+Speech surface discuss position second public back. Worker seek rich almost young.
+Public single able make.",4.42,38x13x34,Black,XS,False,2025-09-27 15:48:56.773089,2025-09-27 15:48:56.773089
+PROD_000200,Sports & Outdoors Product 200,Sports & Outdoors,BrandB,323.26,198.44,Whether rather degree little. Report expect follow beyond discuss reveal view.,0.48,47x13x29,Red,M,False,2025-09-27 15:48:56.773089,2025-09-27 15:48:56.773089

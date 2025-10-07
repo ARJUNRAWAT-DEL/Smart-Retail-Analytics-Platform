@@ -1,0 +1,49 @@
+# Smart Retail Analytics Configuration
+
+# Application Configuration
+app_name: "Smart Retail Analytics"
+version: "1.0.0"
+environment: "development"
+debug: true
+
+# Database Configuration
+database:
+  host: ${DB_HOST}
+  port: ${DB_PORT}
+  database: ${DB_NAME}
+  user: ${DB_USER}
+  password: ${DB_PASSWORD}
+  pool_size: 20
+  max_overflow: 30
+
+# ETL Configuration
+etl:
+  batch_size: 1000
+  max_workers: 4
+  timeout: 300
+
+# Machine Learning Configuration
+ml:
+  models_dir: "models"
+  random_state: 42
+  n_clusters: 5
+  train_test_split: 0.8
+
+# Streaming Configuration
+streaming:
+  buffer_size: 1000
+  batch_interval: 5
+
+# Dashboard Configuration
+dashboard:
+  host: "localhost"
+  port: 8501
+  theme: "light"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  max_file_size: 10485760
+  backup_count: 5
+  format: "json"

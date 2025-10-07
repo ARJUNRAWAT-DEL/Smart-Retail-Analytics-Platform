@@ -1,0 +1,148 @@
+# Smart Retail Analytics Platform v1.4.0 - Python 3.11 Compatible Dependencies
+
+# Core Data Science & ML
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+scipy>=1.9.0
+
+# Deep Learning
+tensorflow>=2.10.0
+torch>=1.12.0
+transformers>=4.21.0
+
+# Time Series & Forecasting
+prophet>=1.1.0
+statsmodels>=0.13.0
+
+# Gradient Boosting
+xgboost>=1.6.0
+lightgbm>=3.3.0
+
+# NLP
+nltk>=3.7.0
+spacy>=3.4.0
+textblob>=0.17.0
+
+# Database & Storage
+psycopg2-binary>=2.9.0
+sqlalchemy>=1.4.0
+redis>=4.3.0
+
+# Web Framework & APIs
+fastapi>=0.85.0
+streamlit>=1.12.0
+uvicorn>=0.18.0
+
+# MLOps & Monitoring
+mlflow>=1.28.0
+great-expectations>=0.15.0
+evidently>=0.2.0
+
+# Data Processing
+apache-airflow>=2.4.0
+pyspark>=3.3.0
+
+# Visualization
+plotly>=5.10.0
+seaborn>=0.11.0
+matplotlib>=3.5.0
+
+# Utilities
+python-dotenv>=0.19.0
+pyyaml>=6.0.0
+click>=8.1.0
+tqdm>=4.64.0
+joblib>=1.1.0
+
+# Testing & Code Quality
+pytest>=7.1.0
+pytest-cov>=3.0.0
+black>=22.6.0
+flake8>=5.0.0
+mypy>=0.971
+pytest>=7.3.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2023.3
+tqdm>=4.65.0
+click>=8.1.0
+
+# File Processing
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Image Processing (Optional)
+pillow>=10.0.0
+
+# Model Management
+joblib>=1.2.0
+
+# System Monitoring
+psutil>=5.9.0
+
+# Jupyter (Development)
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Social Media Integration
+tweepy>=4.14.0
+
+# Data Processing Extras
+lxml>=4.9.0
+beautifulsoup4>=4.12.0
+
+# Performance & Optimization
+numba>=0.57.0
+
+# Testing Utilities
+faker>=19.0.0
+
+# Development Server
+gunicorn>=20.1.0
+
+# Data Export/Import
+reportlab>=4.0.0
+
+# API Rate Limiting
+slowapi>=0.1.8
+
+# Background Tasks
+apscheduler>=3.10.0
+
+# Configuration Management
+dynaconf>=3.1.0
+
+# Data Serialization
+msgpack>=1.0.5
+orjson>=3.9.0
+
+# Compression
+zstandard>=0.21.0
+
+# Logging Enhancements
+colorlog>=6.7.0
+rich>=13.4.0
+
+# Development Debugging
+memory-profiler>=0.60.0
+
+# Social Media & Text Processing
+vaderSentiment>=3.3.2
+
+# Financial Calculations
+numpy-financial>=1.0.0
+
+# Email Templates
+jinja2>=3.1.0
+
+# Progress Bars
+alive-progress>=3.1.0
+
+# CLI Enhancements
+typer>=0.9.0
